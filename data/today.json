@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "repair": {
-    "id": "home-fire-rates-decline",
-    "category": "safety",
-    "title": "Home Fires Became Rarer",
-    "summary": "NFPA reports that U.S. reported home fires fell from 3.2 per thousand people in 1980 to 1.1 in 2023.",
-    "why_it_matters": "Building codes, alarms, safer products, and prevention work make everyday homes less deadly.",
-    "caveat": "Fire deaths still happen, and risk remains much higher where prevention is weak.",
-    "source_name": "National Fire Protection Association",
-    "source_url": "https://www.nfpa.org/education-and-research/research/nfpa-research/fire-statistical-reports/home-structure-fires",
-    "source_checked": "2026-09-03"
+    "id": "ntd-burden-decline",
+    "category": "health",
+    "title": "Neglected Diseases Lost Ground",
+    "summary": "The population requiring neglected tropical disease interventions fell from 2.19 billion in 2010 to 1.4 billion in 2024.",
+    "why_it_matters": "Mass treatment, surveillance, and basic public-health delivery can shrink diseases that mostly affect poor communities.",
+    "caveat": "More than a billion people still require treatment or care.",
+    "source_name": "World Health Organization",
+    "source_url": "https://www.who.int/news-room/questions-and-answers/item/neglected-tropical-diseases",
+    "source_checked": "2026-08-30"
   }
 }
