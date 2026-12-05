@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "repair": {
-    "id": "ntd-burden-decline",
+    "id": "child-hiv-infections-decline",
     "category": "health",
-    "title": "Neglected Diseases Lost Ground",
-    "summary": "The population requiring neglected tropical disease interventions fell from 2.19 billion in 2010 to 1.4 billion in 2024.",
-    "why_it_matters": "Mass treatment, surveillance, and basic public-health delivery can shrink diseases that mostly affect poor communities.",
-    "caveat": "More than a billion people still require treatment or care.",
-    "source_name": "World Health Organization",
-    "source_url": "https://www.who.int/news-room/questions-and-answers/item/neglected-tropical-diseases",
-    "source_checked": "2026-08-30"
+    "title": "Fewer Children Got HIV",
+    "summary": "UNICEF reports that new HIV infections among children aged 0 to 14 fell by about 69 percent since 2010.",
+    "why_it_matters": "Preventing transmission during pregnancy, birth, and breastfeeding protects children before illness begins.",
+    "caveat": "Children still miss testing and treatment, especially where health systems are strained.",
+    "source_name": "UNICEF Data",
+    "source_url": "https://data.unicef.org/topic/hivaids/global-regional-trends/",
+    "source_checked": "2026-09-03"
   }
 }
