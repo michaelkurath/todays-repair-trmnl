@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "repair": {
-    "id": "child-hiv-infections-decline",
+    "id": "neonatal-tetanus-decline",
     "category": "health",
-    "title": "Fewer Children Got HIV",
-    "summary": "UNICEF reports that new HIV infections among children aged 0 to 14 fell by about 69 percent since 2010.",
-    "why_it_matters": "Preventing transmission during pregnancy, birth, and breastfeeding protects children before illness begins.",
-    "caveat": "Children still miss testing and treatment, especially where health systems are strained.",
-    "source_name": "UNICEF Data",
-    "source_url": "https://data.unicef.org/topic/hivaids/global-regional-trends/",
-    "source_checked": "2026-09-03"
+    "title": "Newborn Tetanus Fell",
+    "summary": "WHO estimates neonatal tetanus deaths fell by 88 percent from about 200,000 in 2000 to 24,000 in 2021.",
+    "why_it_matters": "Vaccination, clean delivery, and umbilical-cord care can prevent a disease that kills newborns in their first days.",
+    "caveat": "Several countries have not yet reached elimination status, and setbacks remain possible.",
+    "source_name": "World Health Organization",
+    "source_url": "https://www.who.int/initiatives/maternal-and-neonatal-tetanus-elimination-%28mnte%29",
+    "source_checked": "2026-08-30"
   }
 }
