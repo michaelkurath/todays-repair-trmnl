@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "repair": {
-    "id": "neonatal-tetanus-decline",
+    "id": "us-cancer-death-rate-decline",
     "category": "health",
-    "title": "Newborn Tetanus Fell",
-    "summary": "WHO estimates neonatal tetanus deaths fell by 88 percent from about 200,000 in 2000 to 24,000 in 2021.",
-    "why_it_matters": "Vaccination, clean delivery, and umbilical-cord care can prevent a disease that kills newborns in their first days.",
-    "caveat": "Several countries have not yet reached elimination status, and setbacks remain possible.",
-    "source_name": "World Health Organization",
-    "source_url": "https://www.who.int/initiatives/maternal-and-neonatal-tetanus-elimination-%28mnte%29",
-    "source_checked": "2026-08-30"
+    "title": "Cancer Death Rates Fell",
+    "summary": "The American Cancer Society reports that the U.S. cancer death rate fell by 34 percent from 1991 to 2022.",
+    "why_it_matters": "Less smoking, earlier detection, and better treatment turned many diagnoses into longer lives.",
+    "caveat": "This is U.S.-specific, and cancer incidence is rising for some groups and cancer types.",
+    "source_name": "American Cancer Society",
+    "source_url": "https://pressroom.cancer.org/2025CancerFactsandFigures",
+    "source_checked": "2026-09-03"
   }
 }
