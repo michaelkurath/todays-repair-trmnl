@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "repair": {
-    "id": "us-cancer-death-rate-decline",
-    "category": "health",
-    "title": "Cancer Death Rates Fell",
-    "summary": "The American Cancer Society reports that the U.S. cancer death rate fell by 34 percent from 1991 to 2022.",
-    "why_it_matters": "Less smoking, earlier detection, and better treatment turned many diagnoses into longer lives.",
-    "caveat": "This is U.S.-specific, and cancer incidence is rising for some groups and cancer types.",
-    "source_name": "American Cancer Society",
-    "source_url": "https://pressroom.cancer.org/2025CancerFactsandFigures",
-    "source_checked": "2026-09-03"
+    "id": "oil-tanker-spills-decline",
+    "category": "pollution_repair",
+    "title": "Tanker Oil Spills Fell",
+    "summary": "ITOPF reports that oil lost from tanker spills in the 2010s was 95 percent lower than in the 1970s.",
+    "why_it_matters": "Rules, ship design, navigation, and response systems made a dirty global industry less accident-prone.",
+    "caveat": "Oil spills still happen, and this metric covers tankers rather than all oil pollution.",
+    "source_name": "ITOPF",
+    "source_url": "https://www.itopf.org/knowledge-resources/data-statistics/oil-tanker-spill-statistics-2025/",
+    "source_checked": "2026-08-30"
   }
 }
