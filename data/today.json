@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "repair": {
-    "id": "acid-rain-emissions-fell",
-    "category": "pollution_repair",
-    "title": "Acid Rain Was Reduced",
-    "summary": "From 1995 to 2023, annual sulfur dioxide emissions from U.S. power plants fell by 95 percent.",
-    "why_it_matters": "A major pollution problem was reduced through enforceable rules, monitoring, and cleaner technology.",
-    "caveat": "This is a U.S. example, and power-sector progress does not fix all air pollution.",
-    "source_name": "U.S. Environmental Protection Agency",
-    "source_url": "https://www.epa.gov/power-sector/progress-report-emissions-reductions",
-    "source_checked": "2026-08-29"
+    "id": "financial-account-growth",
+    "category": "living_conditions",
+    "title": "More Adults Got Accounts",
+    "summary": "World Bank data shows global account ownership rose from 51 percent of adults in 2011 to 79 percent in 2024.",
+    "why_it_matters": "Basic accounts can make saving, receiving pay, sending money, and handling shocks easier.",
+    "caveat": "An account does not guarantee financial security, and many people remain excluded.",
+    "source_name": "World Bank",
+    "source_url": "https://blogs.worldbank.org/en/developmenttalk/digital-technology-is-unlocking-financial-inclusion",
+    "source_checked": "2026-08-30"
   }
 }
