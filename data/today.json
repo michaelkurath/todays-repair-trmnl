@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "repair": {
-    "id": "financial-account-growth",
+    "id": "child-labour-decline",
     "category": "living_conditions",
-    "title": "More Adults Got Accounts",
-    "summary": "World Bank data shows global account ownership rose from 51 percent of adults in 2011 to 79 percent in 2024.",
-    "why_it_matters": "Basic accounts can make saving, receiving pay, sending money, and handling shocks easier.",
-    "caveat": "An account does not guarantee financial security, and many people remain excluded.",
-    "source_name": "World Bank",
-    "source_url": "https://blogs.worldbank.org/en/developmenttalk/digital-technology-is-unlocking-financial-inclusion",
-    "source_checked": "2026-08-30"
+    "title": "Child Labour Declined",
+    "summary": "Since 2000, child labour has almost halved, falling from 246 million children to 138 million.",
+    "why_it_matters": "Fewer children are losing childhood, school, and health to work they should not have to do.",
+    "caveat": "The world missed its elimination target, and progress is still far too slow.",
+    "source_name": "UNICEF",
+    "source_url": "https://www.unicef.org/press-releases/despite-progress-child-labour-still-affects-138-million-children-globally-ilo-unicef",
+    "source_checked": "2026-08-29"
   }
 }
