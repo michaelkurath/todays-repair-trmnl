@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "repair": {
-    "id": "bald-eagle-recovery",
-    "category": "nature_returns",
-    "title": "Bald Eagles Came Back",
-    "summary": "The lower-48 bald eagle population rose from about 487 breeding pairs in 1963 to 9,789 pairs by 2007.",
-    "why_it_matters": "Banning DDT, protecting habitat, and enforcing wildlife law helped reverse a visible collapse.",
-    "caveat": "Recovery still depends on habitat protection and long-term monitoring.",
-    "source_name": "U.S. Fish and Wildlife Service",
-    "source_url": "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus",
-    "source_checked": "2026-08-29"
+    "id": "electricity-access-growth",
+    "category": "infrastructure",
+    "title": "Electricity Reached More People",
+    "summary": "Since 2010, about 800 million people have gained access to electricity.",
+    "why_it_matters": "Light, refrigeration, communication, and safer work become possible when reliable power reaches a home.",
+    "caveat": "Hundreds of millions still live without electricity, and progress has been uneven.",
+    "source_name": "International Energy Agency",
+    "source_url": "https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target",
+    "source_checked": "2026-08-30"
   }
 }
