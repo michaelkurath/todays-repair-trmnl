@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "repair": {
-    "id": "clean-cooking-access-growth",
-    "category": "living_conditions",
-    "title": "Cleaner Cooking Spread",
-    "summary": "Since 2010, about 1.5 billion people have gained access to clean cooking.",
-    "why_it_matters": "Cleaner cooking reduces household smoke, one of the everyday hazards that quietly damages health.",
-    "caveat": "Many households still rely on polluting fuels, especially where energy access is fragile.",
+    "id": "renewable-electricity-growth",
+    "category": "energy",
+    "title": "Clean Power Keeps Growing",
+    "summary": "Renewables supplied about 32 percent of global electricity in 2024, with the share projected to rise through 2030.",
+    "why_it_matters": "The energy system is not fixed in place; infrastructure can shift when technology, policy, and cost line up.",
+    "caveat": "Electricity is only part of total energy use, and grid buildout remains a serious bottleneck.",
     "source_name": "International Energy Agency",
-    "source_url": "https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target",
-    "source_checked": "2026-08-30"
+    "source_url": "https://www.iea.org/reports/renewables-2025/renewable-electricity",
+    "source_checked": "2026-08-29"
   }
 }
