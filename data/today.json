@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "repair": {
-    "id": "renewable-electricity-growth",
-    "category": "energy",
-    "title": "Clean Power Keeps Growing",
-    "summary": "Renewables supplied about 32 percent of global electricity in 2024, with the share projected to rise through 2030.",
-    "why_it_matters": "The energy system is not fixed in place; infrastructure can shift when technology, policy, and cost line up.",
-    "caveat": "Electricity is only part of total energy use, and grid buildout remains a serious bottleneck.",
-    "source_name": "International Energy Agency",
-    "source_url": "https://www.iea.org/reports/renewables-2025/renewable-electricity",
-    "source_checked": "2026-08-29"
+    "id": "child-marriage-decline",
+    "category": "living_conditions",
+    "title": "Fewer Girls Became Child Brides",
+    "summary": "UNICEF reports that the share of young women married as children fell from about one in four a decade ago to about one in five.",
+    "why_it_matters": "Delayed marriage can protect girls' schooling, health, autonomy, and childhood.",
+    "caveat": "Progress is too slow for the 2030 goal, and conflict can quickly reverse gains.",
+    "source_name": "UNICEF",
+    "source_url": "https://data.unicef.org/resources/is-an-end-to-child-marriage-within-reach/",
+    "source_checked": "2026-08-30"
   }
 }
