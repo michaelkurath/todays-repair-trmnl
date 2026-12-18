@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "repair": {
-    "id": "out-of-school-children-decline",
-    "category": "education",
-    "title": "Fewer Children Miss School",
-    "summary": "UNESCO estimates that out-of-school numbers fell by 33 percent between 2000 and 2015.",
-    "why_it_matters": "School access improved for many children during a period of focused global education investment.",
-    "caveat": "Progress has stalled and partly reversed since 2015.",
-    "source_name": "UNESCO",
-    "source_url": "https://www.unesco.org/en/education/view/outofschool",
-    "source_checked": "2026-08-30"
+    "id": "drinking-water-access",
+    "category": "infrastructure",
+    "title": "Clean Water Reached More Homes",
+    "summary": "Between 2015 and 2024, 961 million people gained access to safely managed drinking water services.",
+    "why_it_matters": "Better water access prevents disease and gives people time back from collecting water.",
+    "caveat": "Billions still lack safely managed drinking water.",
+    "source_name": "UNICEF Data",
+    "source_url": "https://data.unicef.org/topic/water-and-sanitation/drinking-water/",
+    "source_checked": "2026-08-29"
   }
 }
