@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "repair": {
-    "id": "drinking-water-access",
-    "category": "infrastructure",
-    "title": "Clean Water Reached More Homes",
-    "summary": "Between 2015 and 2024, 961 million people gained access to safely managed drinking water services.",
-    "why_it_matters": "Better water access prevents disease and gives people time back from collecting water.",
-    "caveat": "Billions still lack safely managed drinking water.",
-    "source_name": "UNICEF Data",
-    "source_url": "https://data.unicef.org/topic/water-and-sanitation/drinking-water/",
-    "source_checked": "2026-08-29"
+    "id": "measles-deaths-decline",
+    "category": "health",
+    "title": "Measles Deaths Dropped",
+    "summary": "Global measles deaths fell by 88 percent between 2000 and 2024, largely because vaccination reached more children.",
+    "why_it_matters": "A familiar vaccine prevented millions of deaths from a disease that still spreads fast when protection slips.",
+    "caveat": "Cases and outbreaks have risen again, so this repair depends on sustained immunization.",
+    "source_name": "World Health Organization",
+    "source_url": "https://www.who.int/news/item/28-11-2025-measles-deaths-down-88--since-2000--but-cases-surge",
+    "source_checked": "2026-08-30"
   }
 }
