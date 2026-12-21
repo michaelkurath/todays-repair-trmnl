@@ -633,24 +633,26 @@
       };
 
       const renderToday = async () => {
-        let repair = null;
-        let repairDate = utcToday();
+        const today = utcToday();
+        let payload = null;
 
         try {
           const response = await fetch("data/today.json", { cache: "no-store" });
           if (response.ok) {
-            const payload = await response.json();
-            repair = payload.repair;
-            repairDate = payload.date || repairDate;
+            payload = await response.json();
           }
         } catch (error) {
-          repair = null;
+          payload = null;
         }
 
-        repair =
-          repair ||
-          scheduledRepair(state.repairs, state.schedule, repairDate) ||
-          fallbackRepair(state.repairs);
+        // Scheduled builds can arrive late. Use the bundled calendar for today's
+        // entry before falling back to a previously published payload.
+        const scheduled = scheduledRepair(state.repairs, state.schedule, today);
+        const datedFallback = payload?.repair && payload?.date ? payload : null;
+        const publishedToday = datedFallback?.date === today ? datedFallback.repair : null;
+        const repair =
+          publishedToday || scheduled || datedFallback?.repair || fallbackRepair(state.repairs);
+        const repairDate = publishedToday || scheduled ? today : datedFallback?.date || today;
 
         document.getElementById("today-date").textContent = formatDate(repairDate);
         const card = document.getElementById("today-card");
