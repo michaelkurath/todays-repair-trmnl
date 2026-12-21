@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "repair": {
-    "id": "trachoma-eliminated-countries",
-    "category": "health",
-    "title": "Trachoma Lost Ground",
-    "summary": "By July 2026, WHO had validated 32 countries as having eliminated trachoma as a public health problem.",
-    "why_it_matters": "Millions of people are less exposed to a preventable infectious cause of blindness.",
-    "caveat": "Elimination as a public health problem does not mean the infection has disappeared everywhere.",
-    "source_name": "World Health Organization",
-    "source_url": "https://www.who.int/news-room/fact-sheets/detail/trachoma",
-    "source_checked": "2026-08-29"
+    "id": "chemical-weapons-stockpiles-destroyed",
+    "category": "safety",
+    "title": "Declared Chemical Weapons Were Destroyed",
+    "summary": "In 2023, OPCW verified that all declared chemical weapons stockpiles had been irreversibly destroyed.",
+    "why_it_matters": "Treaties, inspections, and patient destruction work removed a class of weapons built for mass suffering.",
+    "caveat": "Undeclared weapons, alleged use, and toxic industrial chemicals remain serious risks.",
+    "source_name": "Organisation for the Prohibition of Chemical Weapons",
+    "source_url": "https://www.opcw.org/media-centre/news/2023/07/opcw-confirms-all-declared-chemical-weapons-stockpiles-verified",
+    "source_checked": "2026-09-03"
   }
 }
