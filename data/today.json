@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "repair": {
-    "id": "chemical-weapons-stockpiles-destroyed",
-    "category": "safety",
-    "title": "Declared Chemical Weapons Were Destroyed",
-    "summary": "In 2023, OPCW verified that all declared chemical weapons stockpiles had been irreversibly destroyed.",
-    "why_it_matters": "Treaties, inspections, and patient destruction work removed a class of weapons built for mass suffering.",
-    "caveat": "Undeclared weapons, alleged use, and toxic industrial chemicals remain serious risks.",
-    "source_name": "Organisation for the Prohibition of Chemical Weapons",
-    "source_url": "https://www.opcw.org/media-centre/news/2023/07/opcw-confirms-all-declared-chemical-weapons-stockpiles-verified",
-    "source_checked": "2026-09-03"
+    "id": "birth-registration-growth",
+    "category": "everyday_humanity",
+    "title": "More Children Were Counted",
+    "summary": "UNICEF says birth registration for children under five rose from about 60 percent in 2000 to 77 percent today.",
+    "why_it_matters": "A birth record helps children claim identity, services, school access, and legal protection.",
+    "caveat": "About 150 million children under five still remain unregistered.",
+    "source_name": "UNICEF",
+    "source_url": "https://www.unicef.org/stories/birth-registration",
+    "source_checked": "2026-08-30"
   }
 }
