@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "repair": {
-    "id": "birth-registration-growth",
-    "category": "everyday_humanity",
-    "title": "More Children Were Counted",
-    "summary": "UNICEF says birth registration for children under five rose from about 60 percent in 2000 to 77 percent today.",
-    "why_it_matters": "A birth record helps children claim identity, services, school access, and legal protection.",
-    "caveat": "About 150 million children under five still remain unregistered.",
-    "source_name": "UNICEF",
-    "source_url": "https://www.unicef.org/stories/birth-registration",
-    "source_checked": "2026-08-30"
+    "id": "protected-areas-expanded",
+    "category": "nature_returns",
+    "title": "More Nature Is Protected",
+    "summary": "In 2024, protected and conserved areas covered 17.6 percent of land and inland waters and 8.4 percent of marine areas.",
+    "why_it_matters": "More ecosystems now have at least some formal protection instead of being left entirely exposed.",
+    "caveat": "Coverage is not the same as good management, and the world is still short of the 2030 target.",
+    "source_name": "Protected Planet",
+    "source_url": "https://digitalreport.protectedplanet.net/",
+    "source_checked": "2026-08-29"
   }
 }
