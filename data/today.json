@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "repair": {
-    "id": "protected-areas-expanded",
-    "category": "nature_returns",
-    "title": "More Nature Is Protected",
-    "summary": "In 2024, protected and conserved areas covered 17.6 percent of land and inland waters and 8.4 percent of marine areas.",
-    "why_it_matters": "More ecosystems now have at least some formal protection instead of being left entirely exposed.",
-    "caveat": "Coverage is not the same as good management, and the world is still short of the 2030 target.",
-    "source_name": "Protected Planet",
-    "source_url": "https://digitalreport.protectedplanet.net/",
-    "source_checked": "2026-08-29"
+    "id": "tuberculosis-lives-saved",
+    "category": "health",
+    "title": "TB Treatment Saved Lives",
+    "summary": "WHO says global efforts to combat tuberculosis have saved an estimated 83 million lives since 2000.",
+    "why_it_matters": "Diagnosis, treatment, and prevention can turn a deadly infection into something curable for many more people.",
+    "caveat": "TB remains widespread, and drug-resistant TB is still a serious threat.",
+    "source_name": "World Health Organization",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+    "source_checked": "2026-08-30"
   }
 }
