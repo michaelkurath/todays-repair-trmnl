@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "repair": {
-    "id": "tuberculosis-lives-saved",
-    "category": "health",
-    "title": "TB Treatment Saved Lives",
-    "summary": "WHO says global efforts to combat tuberculosis have saved an estimated 83 million lives since 2000.",
-    "why_it_matters": "Diagnosis, treatment, and prevention can turn a deadly infection into something curable for many more people.",
-    "caveat": "TB remains widespread, and drug-resistant TB is still a serious threat.",
-    "source_name": "World Health Organization",
-    "source_url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+    "id": "handwashing-access-growth",
+    "category": "infrastructure",
+    "title": "Handwashing Reached More Homes",
+    "summary": "UNICEF reported that access to basic hand hygiene at home rose from 5.0 billion people in 2015 to 5.5 billion in 2020.",
+    "why_it_matters": "Soap and water at home are simple infrastructure that can prevent infection and protect daily life.",
+    "caveat": "If trends continue, many people will still lack basic hand hygiene at the end of the decade.",
+    "source_name": "UNICEF",
+    "source_url": "https://www.unicef.org/press-releases/fact-sheet-global-handwashing-day-unicef-warns-3-10-people-do-not-have-basic",
     "source_checked": "2026-08-30"
   }
 }
