@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "repair": {
-    "id": "handwashing-access-growth",
-    "category": "infrastructure",
-    "title": "Handwashing Reached More Homes",
-    "summary": "UNICEF reported that access to basic hand hygiene at home rose from 5.0 billion people in 2015 to 5.5 billion in 2020.",
-    "why_it_matters": "Soap and water at home are simple infrastructure that can prevent infection and protect daily life.",
-    "caveat": "If trends continue, many people will still lack basic hand hygiene at the end of the decade.",
-    "source_name": "UNICEF",
-    "source_url": "https://www.unicef.org/press-releases/fact-sheet-global-handwashing-day-unicef-warns-3-10-people-do-not-have-basic",
-    "source_checked": "2026-08-30"
+    "id": "ozone-layer-recovery",
+    "category": "climate_repair",
+    "title": "The Ozone Layer Is Recovering",
+    "summary": "Global action phased down ozone-depleting chemicals, and the ozone layer is on a path toward recovery.",
+    "why_it_matters": "It proves international environmental agreements can work when the problem is clear and enforcement is real.",
+    "caveat": "Recovery is still ongoing and depends on continued compliance.",
+    "source_name": "UN Environment Programme",
+    "source_url": "https://www.unep.org/news-and-stories/press-release/ozone-layer-recovery-track-helping-avoid-global-warming-05degc",
+    "source_checked": "2026-08-29"
   }
 }
