@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "repair": {
-    "id": "ozone-layer-recovery",
-    "category": "climate_repair",
-    "title": "The Ozone Layer Is Recovering",
-    "summary": "Global action phased down ozone-depleting chemicals, and the ozone layer is on a path toward recovery.",
-    "why_it_matters": "It proves international environmental agreements can work when the problem is clear and enforcement is real.",
-    "caveat": "Recovery is still ongoing and depends on continued compliance.",
-    "source_name": "UN Environment Programme",
-    "source_url": "https://www.unep.org/news-and-stories/press-release/ozone-layer-recovery-track-helping-avoid-global-warming-05degc",
-    "source_checked": "2026-08-29"
+    "id": "women-parliament-growth",
+    "category": "everyday_humanity",
+    "title": "More Women Entered Parliament",
+    "summary": "UN Women reports that women hold 27.5 percent of parliamentary seats, up from 11 percent in 1995.",
+    "why_it_matters": "Representation changes who is present when laws, budgets, and public priorities are decided.",
+    "caveat": "Parity is still distant, and political power remains uneven within and beyond parliaments.",
+    "source_name": "UN Women",
+    "source_url": "https://www.unwomen.org/en/articles/facts-and-figures/facts-and-figures-womens-leadership-and-political-participation",
+    "source_checked": "2026-09-03"
   }
 }
