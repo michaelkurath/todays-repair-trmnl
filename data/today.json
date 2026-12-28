@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "repair": {
-    "id": "women-parliament-growth",
-    "category": "everyday_humanity",
-    "title": "More Women Entered Parliament",
-    "summary": "UN Women reports that women hold 27.5 percent of parliamentary seats, up from 11 percent in 1995.",
-    "why_it_matters": "Representation changes who is present when laws, budgets, and public priorities are decided.",
-    "caveat": "Parity is still distant, and political power remains uneven within and beyond parliaments.",
-    "source_name": "UN Women",
-    "source_url": "https://www.unwomen.org/en/articles/facts-and-figures/facts-and-figures-womens-leadership-and-political-participation",
-    "source_checked": "2026-09-03"
+    "id": "air-pollution-death-rates",
+    "category": "pollution_repair",
+    "title": "Air Pollution Death Rates Fell",
+    "summary": "Global death rates from total air pollution have nearly halved since 1990, mainly because indoor air pollution declined.",
+    "why_it_matters": "Cleaner fuels, better technology, and public health work can make invisible risks less deadly.",
+    "caveat": "Outdoor air pollution remains a major global health problem.",
+    "source_name": "Our World in Data",
+    "source_url": "https://ourworldindata.org/air-pollution",
+    "source_checked": "2026-08-29"
   }
 }
