@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "repair": {
-    "id": "air-pollution-death-rates",
-    "category": "pollution_repair",
-    "title": "Air Pollution Death Rates Fell",
-    "summary": "Global death rates from total air pollution have nearly halved since 1990, mainly because indoor air pollution declined.",
-    "why_it_matters": "Cleaner fuels, better technology, and public health work can make invisible risks less deadly.",
-    "caveat": "Outdoor air pollution remains a major global health problem.",
-    "source_name": "Our World in Data",
-    "source_url": "https://ourworldindata.org/air-pollution",
-    "source_checked": "2026-08-29"
+    "id": "tobacco-use-decline",
+    "category": "health",
+    "title": "Fewer Adults Use Tobacco",
+    "summary": "WHO estimates that about 1 in 5 adults used tobacco in 2022, down from about 1 in 3 in 2000.",
+    "why_it_matters": "Taxes, warnings, smoke-free rules, and cessation support can shift a huge public-health risk.",
+    "caveat": "Tobacco still kills millions each year, and industry pressure keeps the problem alive.",
+    "source_name": "World Health Organization",
+    "source_url": "https://www.who.int/news/item/16-01-2024-tobacco-use-declines-despite-tobacco-industry-efforts-to-jeopardize-progress",
+    "source_checked": "2026-08-30"
   }
 }
