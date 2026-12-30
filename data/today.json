@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "repair": {
-    "id": "tobacco-use-decline",
-    "category": "health",
-    "title": "Fewer Adults Use Tobacco",
-    "summary": "WHO estimates that about 1 in 5 adults used tobacco in 2022, down from about 1 in 3 in 2000.",
-    "why_it_matters": "Taxes, warnings, smoke-free rules, and cessation support can shift a huge public-health risk.",
-    "caveat": "Tobacco still kills millions each year, and industry pressure keeps the problem alive.",
-    "source_name": "World Health Organization",
-    "source_url": "https://www.who.int/news/item/16-01-2024-tobacco-use-declines-despite-tobacco-industry-efforts-to-jeopardize-progress",
-    "source_checked": "2026-08-30"
+    "id": "giant-panda-downlisted",
+    "category": "nature_returns",
+    "title": "Pandas Became Less Endangered",
+    "summary": "Giant pandas were downlisted from Endangered to Vulnerable after their population increased by 17 percent in a decade.",
+    "why_it_matters": "Habitat protection and long conservation work changed the trajectory for a species people had nearly written off.",
+    "caveat": "Vulnerable still means at risk, especially where habitats are fragmented.",
+    "source_name": "WWF",
+    "source_url": "https://wwf.panda.org/discover/our_focus/wildlife_practice/profiles/mammals/giant_panda/giant_pandas_no_longer_endangered",
+    "source_checked": "2026-08-29"
   }
 }
