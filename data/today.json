@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "repair": {
-    "id": "solar-pv-cost-decline",
-    "category": "energy",
-    "title": "Solar Power Got Cheap",
-    "summary": "IRENA reports that utility-scale solar PV electricity costs fell sharply between 2010 and 2023.",
-    "why_it_matters": "Cheaper clean power makes energy transition less dependent on sacrifice and more dependent on deployment.",
-    "caveat": "Cheap generation still needs grids, storage, permitting, and fair supply chains.",
-    "source_name": "International Renewable Energy Agency",
-    "source_url": "https://www.irena.org/Publications/2024/Sep/Renewable-Power-Generation-Costs-in-2023",
-    "source_checked": "2026-08-30"
+    "id": "bald-eagle-recovery",
+    "category": "nature_returns",
+    "title": "Bald Eagles Came Back",
+    "summary": "The lower-48 bald eagle population rose from about 487 breeding pairs in 1963 to 9,789 pairs by 2007.",
+    "why_it_matters": "Banning DDT, protecting habitat, and enforcing wildlife law helped reverse a visible collapse.",
+    "caveat": "Recovery still depends on habitat protection and long-term monitoring.",
+    "source_name": "U.S. Fish and Wildlife Service",
+    "source_url": "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus",
+    "source_checked": "2026-08-29"
   }
 }
