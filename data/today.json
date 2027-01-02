@@ -1,14 +1,14 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "repair": {
-    "id": "bald-eagle-recovery",
-    "category": "nature_returns",
-    "title": "Bald Eagles Came Back",
-    "summary": "The lower-48 bald eagle population rose from about 487 breeding pairs in 1963 to 9,789 pairs by 2007.",
-    "why_it_matters": "Banning DDT, protecting habitat, and enforcing wildlife law helped reverse a visible collapse.",
-    "caveat": "Recovery still depends on habitat protection and long-term monitoring.",
-    "source_name": "U.S. Fish and Wildlife Service",
-    "source_url": "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus",
-    "source_checked": "2026-08-29"
+    "id": "aviation-fatality-risk-decline",
+    "category": "safety",
+    "title": "Flying Became Much Safer",
+    "summary": "IATA's fatality-risk rate fell from 0.69 per million flight sectors in 2005 to 0.06 in 2024.",
+    "why_it_matters": "Engineering standards, investigation, training, and shared reporting turned lessons from crashes into safer systems.",
+    "caveat": "The rate rose from 2023 to 2024, and safety performance remains uneven between regions.",
+    "source_name": "ICAO / IATA Safety Report",
+    "source_url": "https://www.icao.int/sites/default/files/WACAF/MeetingDocs/2025/%20AASPG/English/%E2%80%8BWorking%20Papers/IATA-Agenda-Item-AASPG-SMO.SG-WP05B.pdf",
+    "source_checked": "2026-09-05"
   }
 }
